@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth selection:bg-neutral-200 selection:text-neutral-900">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'ÉAL | Avant-Garde Pure Hydro-Kinetic Skincare</title>
+    <meta name="description" content="Immerse your skin in cellular hydration. Sculpted with hyper-pure glacial metrics and micro-molecular water suspension.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #060708;
+            color: #E2E8F0;
+        }
+        .font-serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        
+        /* Ultra-Luxury Glass Layering Matrix */
+        .fluid-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.015) 0%, rgba(255, 255, 255, 0.002) 100%);
+            backdrop-filter: blur(40px) saturate(140%);
+            -webkit-backdrop-filter: blur(40px) saturate(140%);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 50px 100px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.02);
+            transition: all 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .fluid-card:hover {
+            border-color: rgba(255, 255, 255, 0.15);
+            box-shadow: 0 60px 130px rgba(255, 255, 255, 0.02);
+            transform: translateY(-4px);
+        }
+
+        /* Ambient Fine Noise Shimmer Overlay */
+        .water-glow-overlay {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.008) 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+
+        /* Luxury Scrollbar */
+        ::-webkit-scrollbar {
+            width: 3px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #060708;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1A1D20;
+            transition: background 0.3s;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #FFFFFF;
+        }
+
+        /* Liquid Text Gradient Shine Flow */
+        @keyframes liquidFlow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .animate-liquid-text {
+            background: linear-gradient(90deg, #FFFFFF, #94A3B8, #FFFFFF);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: liquidFlow 7s linear infinite;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden antialiased water-glow-overlay bg-[#060708]">
+
+    <div id="loader" class="fixed inset-0 bg-[#060708] z-50 flex flex-col justify-center items-center transition-all duration-1000 ease-in-out">
+        <div class="text-center tracking-widest space-y-4">
+            <h1 class="font-serif text-5xl text-white font-light tracking-[0.4em] opacity-0 translate-y-4 transition-all duration-1000" id="loader-title">L'ÉAL</h1>
+            <p class="text-[8px] uppercase tracking-[0.6em] text-neutral-500 opacity-0 transition-all duration-1000 delay-300" id="loader-subtitle">L'Élixir de L'Eau</p>
+            <div class="w-16 h-[1px] bg-neutral-800 mx-auto opacity-0 scale-x-50 transition-all duration-1000 delay-500" id="loader-bar"></div>
+        </div>
+    </div>
+
+    <header id="navbar" class="fixed top-0 left-0 w-full z-40 transition-all duration-700 py-8 bg-transparent">
+        <div class="max-w-7xl mx-auto px-8 flex justify-between items-center gap-4">
+            
+            <a href="#" class="flex flex-col shrink-0">
+                <span class="font-serif text-3xl tracking-[0.3em] text-white font-light">L'ÉAL</span>
+                <span class="text-[7px] uppercase tracking-[0.6em] text-neutral-400 text-center -mt-0.5 block">Laboratoire</span>
+            </a>
+            
+            <nav class="hidden xl:flex items-center space-x-12 text-[9px] uppercase tracking-[0.3em] text-neutral-400 whitespace-nowrap">
+                <a href="#home" class="hover:text-white transition-colors duration-300 relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[1px] after:bg-white hover:after:w-full after:transition-all">L'Élixir</a>
+                <a href="#philosophy" class="hover:text-white transition-colors duration-300 relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[1px] after:bg-white hover:after:w-full after:transition-all">The Science</a>
+                <a href="#collection" class="hover:text-white transition-colors duration-300 relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[1px] after:bg-white hover:after:w-full after:transition-all">The Collection</a>
+                <a href="#experience" class="hover:text-white transition-colors duration-300 relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[1px] after:bg-white hover:after:w-full after:transition-all">Hydro-Therapy</a>
+                <a href="#diagnostics" class="hover:text-white transition-colors duration-300 relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[1px] after:bg-white hover:after:w-full after:transition-all">Skin Analysis</a>
+                <a href="#concierge" class="hover:text-white transition-colors duration-300 relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[1px] after:bg-white hover:after:w-full after:transition-all">Concierge</a>
+            </nav>
+
+            <div class="hidden xl:block shrink-0">
+                <a href="#concierge" class="border border-white/10 hover:border-white text-white text-[9px] uppercase tracking-[0.25em] px-8 py-3.5 transition-all duration-500 bg-white/5 backdrop-blur-md block">
+                    Acquire Atelier Priority
+                </a>
+            </div>
+
+            <button id="mobile-menu-btn" class="xl:hidden text-white focus:outline-none p-2 space-y-1.5" aria-label="Toggle Navigation Menu">
+                <div class="w-6 h-[1px] bg-white transition-transform duration-300" id="bar1"></div>
+                <div class="w-6 h-[1px] bg-white transition-transform duration-300" id="bar2"></div>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden fixed inset-0 bg-[#060708]/99 z-50 flex flex-col justify-center items-center space-y-8 text-xl uppercase tracking-[0.25em] font-serif transition-all duration-500">
+            <button id="close-menu-btn" class="absolute top-8 right-8 text-white focus:outline-none p-4">
+                <i class="fa-solid fa-xmark text-neutral-400 text-xl"></i>
+            </button>
+            <a href="#home" class="mobile-link text-white">L'Élixir</a>
+            <a href="#philosophy" class="mobile-link text-white">The Science</a>
+            <a href="#collection" class="mobile-link text-white">The Collection</a>
+            <a href="#experience" class="mobile-link text-white">Hydro-Therapy</a>
+            <a href="#diagnostics" class="mobile-link text-white">Skin Analysis</a>
+            <a href="#concierge" class="mobile-link text-white border border-white/20 px-8 py-3 mt-4">Acquire Atelier Priority</a>
+        </div>
+    </header>
+
+    <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/20 to-[#060708] z-10 pointer-events-none"></div>
+        
+        <video class="absolute inset-0 w-full h-full object-cover pointer-events-none scale-100 opacity-60 will-change-transform" id="hero-fluid-video" autoplay muted loop playsinline>
+            <source src="I_need_a_cinematic_video_in_th.mp4" type="video/mp4">
+        </video>
+
+        <div class="relative z-20 text-center max-w-5xl px-6 pt-24 space-y-8">
+            <span class="text-[9px] uppercase tracking-[0.6em] text-neutral-400 block font-light opacity-0 translate-y-4 transition-all duration-1000 delay-300 decoding-hero">The Metamorphosis of Pure Water</span>
+            <h1 class="font-serif text-4xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl text-white font-extralight tracking-wide leading-[1.1] opacity-0 translate-y-4 transition-all duration-1000 delay-500 decoding-hero">
+                Molecular Hydro <br><span class="italic font-light animate-liquid-text">Face Cleanser</span>
+            </h1>
+            <div class="w-16 h-[1px] bg-white/40 mx-auto opacity-0 scale-x-50 transition-all duration-1000 delay-700 decoding-hero"></div>
+            <p class="text-xs md:text-sm text-neutral-400 max-w-xl mx-auto font-light tracking-[0.15em] leading-relaxed opacity-0 translate-y-4 transition-all duration-1000 delay-900 decoding-hero">
+                An extraordinary continuous-rinse fluid cell therapy system. Reconceptualized with high-purity glacial surface tensions to safely wash, clarify, and wake deep dermal architectures.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4 opacity-0 translate-y-4 transition-all duration-1000 delay-1100 decoding-hero">
+                <a href="#collection" class="w-full sm:w-auto bg-white text-neutral-950 text-[9px] uppercase tracking-[0.25em] font-semibold px-10 py-4.5 shadow-2xl transition-all duration-500 hover:bg-neutral-200">
+                    Explore The Collection
+                </a>
+                <a href="#diagnostics" class="w-full sm:w-auto border border-white/20 text-white hover:border-white text-[9px] uppercase tracking-[0.25em] px-10 py-4.5 transition-all duration-500 bg-white/5 backdrop-blur-sm">
+                    Begin Skin Blueprint
+                </a>
+            </div>
+        </div>
+
+        <div class="absolute bottom-12 left-1/2 transform -translate-x-1/2 z-20 flex flex-col items-center opacity-40">
+            <span class="text-[8px] uppercase tracking-[0.4em] text-neutral-500 mb-3">Immerse Downward</span>
+            <div class="w-[1px] h-12 bg-gradient-to-b from-white to-transparent animate-pulse"></div>
+        </div>
+    </section>
+
+    <section id="philosophy" class="py-40 bg-[#060708] relative z-20">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                
+                <div class="lg:col-span-5 space-y-8">
+                    <span class="text-[9px] uppercase tracking-[0.4em] text-neutral-400 block font-medium">Cellular Architecture</span>
+                    <h2 class="font-serif text-4xl md:text-5xl lg:text-6xl text-white font-light tracking-wide leading-tight">
+                        The Physics of <br><span class="italic text-neutral-400">Pure Fluid Tension</span>
+                    </h2>
+                    <div class="w-12 h-[1px] bg-white/40"></div>
+                    <p class="text-xs md:text-sm text-neutral-400 font-light leading-relaxed tracking-wide">
+                        Every single drop of our formula behaves with specialized dynamic density. Traditional heavy viscous cleansers trap dead cellular dust against your lipid maps. 
+                    </p>
+                    <p class="text-xs md:text-sm text-neutral-400 font-light leading-relaxed tracking-wide opacity-70">
+                        L'ÉAL reverses standard chemistry bounds. By synthesizing a sub-micromolecular negative ion profile with genuine high-altitude marine extract salts, our wash generates an active microscopic vacuum lift sequence when meeting running water.
+                    </p>
+                </div>
+
+                <div class="lg:col-span-7 grid grid-cols-12 gap-6 relative">
+                    <div class="col-span-8 pt-12">
+                        <div class="overflow-hidden border border-white/10 group shadow-3xl bg-neutral-900">
+                            <img src="https://images.unsplash.com/photo-1615396899839-c99c121888b0?auto=format&fit=crop&q=80&w=800" alt="High-End Clear Water Fluid Splash Detail" class="w-full h-100 object-cover transform transition-transform duration-[3s] group-hover:scale-105 filter brightness-90 saturate-50 group-hover:saturate-100">
+                        </div>
+                    </div>
+                    <div class="col-span-4 relative self-start">
+                        <div class="overflow-hidden border border-white/10 group shadow-3xl bg-neutral-900">
+                            <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=600" alt="Liquid Hydro Gel Application Texture" class="w-full h-72 object-cover transform transition-transform duration-[3s] group-hover:scale-105 filter brightness-75">
+                        </div>
+                    </div>
+                    <div class="absolute -bottom-8 right-6 p-6 max-w-[250px] hidden md:block bg-black/70 backdrop-blur-xl border border-white/5">
+                        <p class="font-serif italic text-white text-lg mb-1">"Flawless Hydro Lift"</p>
+                        <p class="text-[8px] text-neutral-500 uppercase tracking-widest font-medium">— Vogue Global Beauty Labs</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="collection" class="py-36 bg-neutral-950 relative border-t border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="text-center max-w-2xl mx-auto mb-24 space-y-4">
+                <span class="text-[9px] uppercase tracking-[0.5em] text-neutral-400 block font-medium">The Signature Lineup</span>
+                <h2 class="font-serif text-4xl md:text-5xl text-white font-light tracking-wide">Atelier Fluid Formulations</h2>
+                <div class="w-12 h-[1px] bg-white/40 mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                
+                <div class="fluid-card group flex flex-col justify-between overflow-hidden">
+                    <div class="relative overflow-hidden h-[420px] border-b border-white/5 bg-[#0e1011]">
+                        <img src="https://images.unsplash.com/photo-1608248597481-496100c8c836?auto=format&fit=crop&q=80&w=800" alt="Hydro Molecular Gel Cleanser Product Bottle" class="w-full h-full object-cover transform transition-transform duration-[2.5s] group-hover:scale-105 filter brightness-90 saturate-50 group-hover:saturate-100">
+                        <span class="absolute top-6 left-6 z-20 border border-white/10 bg-black/80 text-white text-[8px] uppercase tracking-[0.3em] font-light px-4 py-1.5 backdrop-blur-md">Atelier Masterpiece</span>
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <div class="flex justify-between items-baseline">
+                            <h3 class="font-serif text-2xl text-white tracking-wide">Hydro-Kinetic Face Cleanser</h3>
+                            <span class="text-white/80 font-light tracking-widest text-xs">₹14,500</span>
+                        </div>
+                        <p class="text-xs text-neutral-400 font-light leading-relaxed tracking-wide">
+                            Our primary micro-emulsion fluid network. Transforms seamlessly from dense structural crystal oil into a running hydric foam rinse layer.
+                        </p>
+                        <div class="flex justify-between items-center border-t border-neutral-900 pt-5 text-[9px] uppercase tracking-widest text-neutral-500 font-medium">
+                            <span>Volume: 150mL</span>
+                            <a href="#concierge" class="text-white hover:underline transition-all tracking-[0.2em]">Acquire Vessel</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="fluid-card group flex flex-col justify-between overflow-hidden">
+                    <div class="relative overflow-hidden h-[420px] border-b border-white/5 bg-[#0e1011]">
+                        <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&q=80&w=800" alt="Isotonic Sea Infusion Lotion Toner" class="w-full h-full object-cover transform transition-transform duration-[2.5s] group-hover:scale-105 filter brightness-90 saturate-50 group-hover:saturate-100">
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <div class="flex justify-between items-baseline">
+                            <h3 class="font-serif text-2xl text-white tracking-wide">Isotonic Glacial Infusion</h3>
+                            <span class="text-white/80 font-light tracking-widest text-xs">₹18,000</span>
+                        </div>
+                        <p class="text-xs text-neutral-400 font-light leading-relaxed tracking-wide">
+                            A highly calibrated, mineralized fluid tonic designed to reconstruct skin surface layers immediately following deep cleanse applications.
+                        </p>
+                        <div class="flex justify-between items-center border-t border-neutral-900 pt-5 text-[9px] uppercase tracking-widest text-neutral-500 font-medium">
+                            <span>Volume: 100mL</span>
+                            <a href="#concierge" class="text-white hover:underline transition-all tracking-[0.2em]">Acquire Vessel</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="fluid-card group flex flex-col justify-between overflow-hidden">
+                    <div class="relative overflow-hidden h-[420px] border-b border-white/5 bg-[#0e1011]">
+                        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&q=80&w=800" alt="Molecular Cell Extract Reset Complex Serum" class="w-full h-full object-cover transform transition-transform duration-[2.5s] group-hover:scale-105 filter brightness-90 saturate-50 group-hover:saturate-100">
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <div class="flex justify-between items-baseline">
+                            <h3 class="font-serif text-2xl text-white tracking-wide">Cell Extract Reset Complex</h3>
+                            <span class="text-white/80 font-light tracking-widest text-xs">₹32,500</span>
+                        </div>
+                        <p class="text-xs text-neutral-400 font-light leading-relaxed tracking-wide">
+                            Ultra-concentrated sub-surface serum architecture designed to fix deep expression lines through complex molecular sequence bonds.
+                        </p>
+                        <div class="flex justify-between items-center border-t border-neutral-900 pt-5 text-[9px] uppercase tracking-widest text-neutral-500 font-medium">
+                            <span>Volume: 30mL</span>
+                            <a href="#concierge" class="text-white hover:underline transition-all tracking-[0.2em]">Acquire Vessel</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-36 bg-[#060708]">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="text-center max-w-2xl mx-auto mb-24 space-y-4">
+                <span class="text-[9px] uppercase tracking-[0.5em] text-neutral-400 block font-medium">The Hydro-Therapy Ritual</span>
+                <h2 class="font-serif text-4xl md:text-5xl text-white font-light tracking-wide">The Deep Cleanse Regime</h2>
+                <div class="w-12 h-[1px] bg-white/40 mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 relative z-10">
+                
+                <div class="space-y-6 p-8 bg-neutral-950/40 border border-white/5 relative group">
+                    <div class="overflow-hidden h-52 mb-4 border border-white/5">
+                        <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&q=80&w=500" class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 scale-100 group-hover:scale-105" alt="Vapor Face Mist Architecture">
+                    </div>
+                    <span class="font-serif text-4xl text-neutral-800 block font-light">01</span>
+                    <h3 class="font-serif text-xl text-white tracking-wide">Thermal Vapor Priming</h3>
+                    <p class="text-xs text-neutral-400 font-light leading-relaxed tracking-wide">
+                        Expose skin surfaces to controlled hot micro-vapor flow ranges for roughly 120 seconds to expand pore paths safely without drying out surface hydration levels.
+                    </p>
+                </div>
+
+                <div class="space-y-6 p-8 bg-neutral-950/40 border border-white/5 relative lg:top-6 group">
+                    <div class="overflow-hidden h-52 mb-4 border border-white/5">
+                        <img src="https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?auto=format&fit=crop&q=80&w=500" class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 scale-100 group-hover:scale-105" alt="Cleanser Loop Massage">
+                    </div>
+                    <span class="font-serif text-4xl text-neutral-800 block font-light">02</span>
+                    <h3 class="font-serif text-xl text-white tracking-wide">Kinetic Cleanser Emulsion</h3>
+                    <p class="text-xs text-neutral-400 font-light leading-relaxed tracking-wide">
+                        Apply a small drop of fluid gel to completely dry palms. Massage in slow structural loops across the cheeks, bridge, and neck to activate cell capture locks.
+                    </p>
+                </div>
+
+                <div class="space-y-6 p-8 bg-neutral-950/40 border border-white/5 relative lg:top-12 group">
+                    <div class="overflow-hidden h-52 mb-4 border border-white/5">
+                        <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&q=80&w=500" class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 scale-100 group-hover:scale-105" alt="Hydro Shock Rinse Splash">
+                    </div>
+                    <span class="font-serif text-4xl text-neutral-800 block font-light">03</span>
+                    <h3 class="font-serif text-xl text-white tracking-wide">The Hydro-Vacuum Shock</h3>
+                    <p class="text-xs text-neutral-400 font-light leading-relaxed tracking-wide">
+                        Introduce splash volumes of lukewarm running water. Watch as our formula converts into a light wash layer that draws out micro-impurities seamlessly.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="diagnostics" class="py-36 bg-neutral-950 relative overflow-hidden">
+        <div class="absolute inset-0 bg-cover bg-center opacity-10 filter grayscale brightness-50" style="background-image: url('https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&q=80&w=1600');"></div>
+        <div class="max-w-4xl mx-auto px-8 relative z-10">
+            
+            <div class="fluid-card p-12 md:p-20 text-center space-y-8">
+                <div class="space-y-3">
+                    <span class="text-[9px] uppercase tracking-[0.5em] text-neutral-400 block">Atelier AI Assessment</span>
+                    <h2 class="font-serif text-3xl md:text-5xl text-white font-light tracking-wide">Request Custom Molecular Assessment</h2>
+                    <div class="w-12 h-[1px] bg-white/30 mx-auto mt-4"></div>
+                </div>
+                
+                <p class="text-xs text-neutral-400 font-light leading-relaxed tracking-wide max-w-xl mx-auto">
+                    Provide your primary environmental metrics, water hardness levels, and current stress data indicators below. Our laboratory engine will calculate a completely hyper-customized skin cleansing fluid volume match.
+                </p>
+
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 text-[9px] uppercase tracking-[0.2em] font-medium text-neutral-400">
+                    <button onclick="toggleMetric(this)" class="p-4 border border-white/10 bg-black/40 hover:border-white transition-all duration-300">Dry Alpine</button>
+                    <button onclick="toggleMetric(this)" class="p-4 border border-white/10 bg-black/40 hover:border-white transition-all duration-300">Humid Tropic</button>
+                    <button onclick="toggleMetric(this)" class="p-4 border border-white/10 bg-black/40 hover:border-white transition-all duration-300">Hard Tap Water</button>
+                    <button onclick="toggleMetric(this)" class="p-4 border border-white/10 bg-black/40 hover:border-white transition-all duration-300">Highly Stressed</button>
+                </div>
+
+                <div class="pt-4">
+                    <a href="#concierge" class="inline-block bg-white text-neutral-950 text-[9px] uppercase tracking-[0.25em] font-bold px-12 py-4.5 shadow-2xl transition-all duration-500 hover:bg-neutral-200">
+                        Generate Formulation Profile
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="py-24 bg-[#060708] border-t border-b border-white/5 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-8 flex flex-wrap justify-center items-center gap-12 md:gap-24 opacity-20 grayscale contrast-200">
+            <span class="font-serif text-xl tracking-[0.3em] text-white">VOGUE ELIXIR</span>
+            <span class="font-serif text-xl tracking-[0.4em] text-white italic">HARPER'S BAZAAR</span>
+            <span class="font-serif text-xl tracking-[0.25em] text-white">COSMO LAB</span>
+            <span class="font-serif text-lg tracking-[0.5em] text-white">FORBES LUXE</span>
+        </div>
+    </section>
+
+    <section id="concierge" class="py-36 bg-[#060708] relative">
+        <div class="max-w-4xl mx-auto px-8">
+            <div class="fluid-card p-12 md:p-16 relative">
+                
+                <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+                    <span class="text-[9px] uppercase tracking-[0.5em] text-neutral-400 block font-medium">Secured Acquisition Gate</span>
+                    <h2 class="font-serif text-3xl md:text-4xl text-white font-light tracking-wide">Acquire Atelier Priority Access</h2>
+                    <p class="text-[11px] text-neutral-500 normal-case tracking-wide font-light">Due to small-batch water filtering cycles, premium formulation orders are strictly limited to verified profiles.</p>
+                    <div class="w-16 h-[1px] bg-white/40 mx-auto pt-2"></div>
+                </div>
+
+                <form id="concierge-form" onsubmit="handleAcquisition(event)" class="space-y-8 text-[9px] text-neutral-400 uppercase tracking-[0.25em] font-medium">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div class="flex flex-col space-y-3">
+                            <label for="c-name" class="text-neutral-500 text-[9px]">Full Corporate Signature *</label>
+                            <input type="text" id="c-name" required class="bg-black/40 border border-white/5 focus:border-white/30 px-5 py-4 rounded-none text-white outline-none tracking-normal font-sans text-sm transition-all shadow-inner">
+                        </div>
+                        <div class="flex flex-col space-y-3">
+                            <label for="c-email" class="text-neutral-500 text-[9px]">Secure Communication Route *</label>
+                            <input type="email" id="c-email" required class="bg-black/40 border border-white/5 focus:border-white/30 px-5 py-4 rounded-none text-white outline-none tracking-normal font-sans text-sm transition-all shadow-inner">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div class="flex flex-col space-y-3">
+                            <label for="c-phone" class="text-neutral-500 text-[9px]">Direct Mobile Line *</label>
+                            <input type="tel" id="c-phone" required class="bg-black/40 border border-white/5 focus:border-white/30 px-5 py-4 rounded-none text-white outline-none tracking-normal font-sans text-sm transition-all shadow-inner">
+                        </div>
+                        <div class="flex flex-col space-y-3">
+                            <label for="c-vessel" class="text-neutral-500 text-[9px]">Target Allocation Request *</label>
+                            <select id="c-vessel" required class="bg-black/40 border border-white/5 focus:border-white/30 px-5 py-4 rounded-none text-neutral-400 outline-none tracking-normal font-sans text-sm transition-all shadow-inner">
+                                <option value="cleanser">Hydro-Kinetic Face Cleanser (150mL)</option>
+                                <option value="toner">Isotonic Glacial Infusion (100mL)</option>
+                                <option value="serum">Cell Extract Reset Complex (30mL)</option>
+                                <option value="all">The Complete Tri-System Box</option>
+                            </select>
+                        </div>
+                        <div class="flex flex-col space-y-3">
+                            <label for="c-shipping" class="text-neutral-500 text-[9px]">Sanctuary Delivery Region *</label>
+                            <input type="text" id="c-shipping" placeholder="e.g. Salem, TN" required class="bg-black/40 border border-white/5 focus:border-white/30 px-5 py-4 rounded-none text-white outline-none tracking-normal font-sans text-sm transition-all shadow-inner">
+                        </div>
+                    </div>
+
+                    <div class="pt-4 text-center">
+                        <button type="submit" class="w-full bg-white text-neutral-950 text-[10px] uppercase tracking-[0.25em] font-bold px-14 py-5 shadow-2xl transition-all duration-500 hover:bg-neutral-200">
+                            Transmit Priority Request Protocol
+                        </button>
+                    </div>
+                </form>
+
+                <div id="acquisition-success" class="hidden absolute inset-0 bg-[#060708] z-30 flex flex-col justify-center items-center text-center p-8 transition-opacity duration-500 border border-white/10">
+                    <i class="fa-solid fa-compass-drafting text-white text-5xl mb-6 animate-pulse"></i>
+                    <h3 class="font-serif text-3xl text-white tracking-wide mb-3">Allocation Request Logged</h3>
+                    <p class="text-xs text-neutral-400 max-w-md mx-auto leading-relaxed font-sans normal-case tracking-wide font-light">
+                        Our premium digital logistics matrix has flagged your sanctuary route. A formal encrypted delivery voucher and pipeline confirmation dispatch document will process to your inbox inside 12 hours.
+                    </p>
+                    <button onclick="resetAcquisitionForm()" class="mt-8 text-[10px] border border-white/20 text-white tracking-[0.2em] px-8 py-3 uppercase hover:bg-white hover:text-black transition-all duration-500">
+                        Submit Separate Order
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-36 bg-neutral-950 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                
+                <div class="lg:col-span-5 space-y-8">
+                    <div class="space-y-3">
+                        <span class="text-[9px] uppercase tracking-[0.4em] text-neutral-400 block font-medium">Global Footprint</span>
+                        <h2 class="font-serif text-4xl text-white font-light tracking-wide">The Salem Atelier Studio</h2>
+                        <div class="w-12 h-[1px] bg-white/40 mt-2"></div>
+                    </div>
+
+                    <div class="space-y-6 text-[10px] uppercase tracking-[0.2em] text-neutral-400 font-light leading-relaxed">
+                        <div class="flex items-start gap-4">
+                            <div class="text-white text-base mt-0.5"><i class="fa-solid fa-building-columns"></i></div>
+                            <div>
+                                <h4 class="text-white font-medium mb-1">Physical Research House</h4>
+                                <p class="font-sans normal-case tracking-wide text-sm text-neutral-400 font-light">Suite 9B Cellular Enclave, Yercaud Foot Blvd, Salem, Tamil Nadu, India</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 h-96 border border-white/10 relative group bg-black overflow-hidden shadow-3xl">
+                    <iframe class="w-full h-full grayscale opacity-20 filter contrast-125 brightness-75 transition-all duration-1000 group-hover:opacity-40 group-hover:grayscale-0" src="https://maps.google.com/maps?q=Salem,%20Tamil%20Nadu,%20India&t=&z=13&ie=UTF8&iwloc=&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#030405] border-t border-white/5 py-24 text-[11px] text-neutral-500 tracking-[0.25em] uppercase">
+        <div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-4 gap-16 mb-16">
+            
+            <div class="space-y-5 normal-case tracking-normal">
+                <span class="font-serif text-3xl tracking-[0.3em] text-white block uppercase">L'ÉAL</span>
+                <p class="text-xs text-neutral-400 leading-relaxed font-light">
+                    Sustaining immaculate molecular metrics in skin structural renewal pathways since inception.
+                </p>
+            </div>
+
+            <div class="space-y-4">
+                <h4 class="text-white font-medium text-[11px] tracking-[0.25em]">The Formulations</h4>
+                <ul class="space-y-3 text-[10px] text-neutral-500">
+                    <li><a href="#" class="hover:text-white transition-colors duration-300">Hydro-Cleansers</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors duration-300">Glacial Isotonics</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors duration-300">Sequence Serums</a></li>
+                </ul>
+            </div>
+
+            <div class="space-y-4">
+                <h4 class="text-white font-medium text-[11px] tracking-[0.25em]">Corporate Legals</h4>
+                <ul class="space-y-3 text-[10px] text-neutral-500">
+                    <li><a href="#" class="hover:text-white transition-colors duration-300">Sourcing Charter</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors duration-300">Privacy Blueprint</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors duration-300">Terms of Sanctuary</a></li>
+                </ul>
+            </div>
+
+            <div class="space-y-4 normal-case tracking-normal">
+                <h4 class="text-white font-medium uppercase text-[11px] tracking-[0.25em]">The Gazette</h4>
+                <p class="text-[11px] text-neutral-400 font-light leading-relaxed">Subscribe for first access to small-batch cell harvesting runs.</p>
+                <div class="flex border-b border-neutral-800 pb-2 mt-4 uppercase tracking-widest">
+                    <input type="email" placeholder="Enter secure routing email..." class="bg-transparent font-sans text-xs outline-none text-white tracking-normal w-full py-1">
+                    <button class="text-white p-1"><i class="fa-solid fa-arrow-right-long"></i></button>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="max-w-7xl mx-auto px-8 border-t border-neutral-900 pt-10 flex flex-col sm:flex-row justify-between items-center text-[9px] text-neutral-600 tracking-widest">
+            <span>© 2026 L'ÉAL Atelier House International. All Rights Reserved.</span>
+            <span class="mt-3 sm:mt-0 text-[8px]">Designed by Award-Winning Luxury Digital Agency Architectural Concept</span>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth Curtain Entry Sequence
+        window.addEventListener('DOMContentLoaded', () => {
+            const title = document.getElementById('loader-title');
+            const subtitle = document.getElementById('loader-subtitle');
+            const bar = document.getElementById('loader-bar');
+            
+            setTimeout(() => { title.classList.remove('opacity-0', 'translate-y-4'); }, 200);
+            setTimeout(() => { subtitle.classList.remove('opacity-0'); }, 500);
+            setTimeout(() => { bar.classList.remove('opacity-0', 'scale-x-50'); }, 700);
+
+            setTimeout(() => {
+                const loader = document.getElementById('loader');
+                loader.classList.add('opacity-0');
+                setTimeout(() => {
+                    loader.style.display = 'none';
+                    document.querySelectorAll('.decoding-hero').forEach(el => {
+                        el.classList.remove('opacity-0', 'translate-y-4');
+                    });
+                }, 1000);
+            }, 2300);
+        });
+
+        // Fixed Transparent Navigation and Parallax Scroll Kinetics
+        const navbar = document.getElementById('navbar');
+        const heroVideo = document.getElementById('hero-fluid-video');
+        
+        window.addEventListener('scroll', () => {
+            const scrollPos = window.scrollY;
+
+            // 1. Dynamic Video Zoom Parallax Kinetic Rule
+            if (heroVideo && scrollPos < window.innerHeight) {
+                // Scales video perfectly up to 1.15x as you descend down pages
+                let scaleVal = 1 + (scrollPos / window.innerHeight) * 0.15;
+                heroVideo.style.transform = `scale(${scaleVal})`;
+            }
+
+            // 2. Navigation State Morphing Transition 
+            if (scrollPos > 60) {
+                navbar.classList.remove('py-8', 'bg-transparent');
+                navbar.classList.add('bg-[#060708]/85', 'py-4', 'shadow-2xl', 'backdrop-blur-2xl', 'border-b', 'border-white/5');
+            } else {
+                navbar.classList.remove('bg-[#060708]/85', 'py-4', 'shadow-2xl', 'backdrop-blur-2xl', 'border-b', 'border-white/5');
+                navbar.classList.add('py-8', 'bg-transparent');
+            }
+        });
+
+        // Mobile Menu Toggles
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const closeMenuBtn = document.getElementById('close-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => { mobileMenu.classList.remove('hidden'); });
+        const closeDrawer = () => { mobileMenu.classList.add('hidden'); };
+        closeMenuBtn.addEventListener('click', closeDrawer);
+        mobileLinks.forEach(link => link.addEventListener('click', closeDrawer));
+
+        // Interactive Diagnostic Button Selectors
+        function toggleMetric(element) {
+            element.classList.toggle('border-white');
+            element.classList.toggle('text-white');
+            element.classList.toggle('bg-white/5');
+        }
+
+        // Secure Form Management
+        function handleAcquisition(event) {
+            event.preventDefault();
+            document.getElementById('acquisition-success').classList.remove('hidden');
+        }
+
+        function resetAcquisitionForm() {
+            document.getElementById('concierge-form').reset();
+            document.getElementById('acquisition-success').classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
